@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TermoLib", "TermoLib\TermoLib.csproj", "{02493C0A-ECAF-4C31-8CB8-813E04781758}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TermoTest", "TermoTest\TermoTest.csproj", "{6F8BBC4A-E5B6-4650-A0FD-686D5C9D7902}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TermoApp", "TermoApp\TermoApp.csproj", "{97D02F40-0C52-4314-BC7D-FABE315D1BCA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{02493C0A-ECAF-4C31-8CB8-813E04781758}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{02493C0A-ECAF-4C31-8CB8-813E04781758}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{02493C0A-ECAF-4C31-8CB8-813E04781758}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{02493C0A-ECAF-4C31-8CB8-813E04781758}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6F8BBC4A-E5B6-4650-A0FD-686D5C9D7902}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F8BBC4A-E5B6-4650-A0FD-686D5C9D7902}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F8BBC4A-E5B6-4650-A0FD-686D5C9D7902}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F8BBC4A-E5B6-4650-A0FD-686D5C9D7902}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97D02F40-0C52-4314-BC7D-FABE315D1BCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97D02F40-0C52-4314-BC7D-FABE315D1BCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97D02F40-0C52-4314-BC7D-FABE315D1BCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97D02F40-0C52-4314-BC7D-FABE315D1BCA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD21CDF1-F1B6-4DE1-A9E0-14E293E70A3F}
+	EndGlobalSection
+EndGlobal
